@@ -1,7 +1,3 @@
-# Dmitry Voropaev
-
-AI Architect & Tech Lead · CPython contributor
-
 I build AI systems for regulated environments, with a focus on LLM infrastructure, retrieval, distributed systems and security.
 
 I’m pursuing an MSc in Artificial Intelligence at ITMO University and hold a BSc in Information Security.
@@ -20,10 +16,5 @@ I’m pursuing an MSc in Artificial Intelligence at ITMO University and hold a B
 ### Engineering interests
 
 LLM inference · AI agents · Distributed systems · Applied security · Information retrieval
-
-### Selected projects
-
-- **[Knowbase](https://github.com/v0ropaev/knowbase)** · A Git-versioned knowledge base built from source code, with links to the original files and MCP access for AI agents.
-- **[Zero Trust API](https://github.com/v0ropaev/zta-internal-api-prototype)** · A FastAPI prototype for internal services using mutual TLS and certificate-bound tokens.
 
 [Telegram](https://t.me/voropaev_dy)

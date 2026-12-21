@@ -2,13 +2,10 @@
 
 <p align="center">
   <b>AI Architect</b> · <b>Tech Lead</b> · <b>Python Developer</b><br/>
-  Building AI systems with a security &amp; audit mindset.
+  CPython contributor · MSc student in Artificial Intelligence at ITMO University
 </p>
 
 <p align="center">
-  <a href="mailto:workerv0ropaev@yandex.ru">
-    <img src="https://img.shields.io/badge/Email-D14836?logo=maildotru&logoColor=white" alt="Email"/>
-  </a>
   <a href="https://t.me/voropaev_dy">
     <img src="https://img.shields.io/badge/Telegram-26A5E4?logo=telegram&logoColor=white" alt="Telegram"/>
   </a>
@@ -16,12 +13,57 @@
 
 ---
 
+### Open source
+
+I contribute to CPython and the tools I use to build, serve, and evaluate AI systems.
+
+**CPython** · [What’s New in Python 3.16](https://github.com/python/cpython/blob/60d0167bd7c8bbe9ec6908ae8b33050544b201b7/Doc/whatsnew/3.16.rst#L1599-L1607) credits my [fix for `gzip` and `tarfile`](https://github.com/python/cpython/pull/158125). An archive named `model.tgz` now records `model.tar` as its original filename. My [`array.array` help fix and regression test](https://github.com/python/cpython/pull/158040) shipped in [3.14.9](https://github.com/python/cpython/blob/v3.14.9/Misc/NEWS.d/3.14.9.rst#L899-L905) and [3.15.1](https://github.com/python/cpython/blob/v3.15.1/Misc/NEWS.d/3.15.1.rst#L1943-L1949).
+
+| Project | Selected merged contributions |
+| --- | --- |
+| NVIDIA TensorRT-LLM & AIPerf | Made the VisionArena benchmark [respect the requested prompt count](https://github.com/NVIDIA/TensorRT-LLM/pull/20101) and [preserved task dependencies across warmup](https://github.com/ai-dynamo/aiperf/pull/1846). |
+| NVIDIA NeMo Agent Toolkit | [Handled MCP tool properties that conflict with Pydantic field names](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2442) and [fixed tool selection for grouped functions](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2445). |
+| Anthropic Buffa | Added [strict decoding for unknown JSON fields](https://github.com/anthropics/buffa/pull/464) and [bounded allocations in reflective JSON parsing](https://github.com/anthropics/buffa/pull/466). |
+| Microsoft PyRIT | Built [scorers for ANSI escape sequences](https://github.com/microsoft/PyRIT/pull/2688) and a [DecodingTrust toxicity dataset loader](https://github.com/microsoft/PyRIT/pull/1821). |
+| Agent2Agent SDKs | Fixed [cancellation propagation in Python](https://github.com/a2aproject/a2a-python/pull/1402) and [task filtering at the timestamp boundary in Java](https://github.com/a2aproject/a2a-java/pull/1428). |
+| MLflow & Pydantic Logfire | [Preserved image inputs in chat conversion](https://github.com/mlflow/mlflow/pull/27308) and [added reasoning token counts to Anthropic traces](https://github.com/pydantic/logfire/pull/3040). |
+
+I also report bugs with reproducible examples. My [MCP Inspector report](https://github.com/modelcontextprotocol/inspector/issues/3328) led to a [fix for the CLI changing the types of JSON arguments](https://github.com/modelcontextprotocol/inspector/pull/3349).
+
+<details>
+<summary><b>146 merged pull requests across 46 public repositories</b> · December 2026</summary>
+
+**Python**  
+[CPython](https://github.com/python/cpython/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (4) · [Pydantic Logfire](https://github.com/pydantic/logfire/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (2)
+
+**Agents and evaluation**  
+[NeMo Agent Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (19) · [A2A Python](https://github.com/a2aproject/a2a-python/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (3) · [A2A Java](https://github.com/a2aproject/a2a-java/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (3) · [PyRIT](https://github.com/microsoft/PyRIT/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (6) · [Presidio](https://github.com/data-privacy-stack/presidio/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (2) · [ogx](https://github.com/ogx-ai/ogx/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (6) · [llguidance](https://github.com/guidance-ai/llguidance/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (1)
+
+**Inference and benchmarks**  
+[TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (1) · [Model Optimizer](https://github.com/NVIDIA/Model-Optimizer/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (3) · [LLM Compressor](https://github.com/vllm-project/llm-compressor/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (1) · [AIPerf](https://github.com/ai-dynamo/aiperf/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (3) · [aitune](https://github.com/ai-dynamo/aitune/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (5) · [NIXL](https://github.com/ai-dynamo/nixl/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (3) · [modelexpress](https://github.com/ai-dynamo/modelexpress/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (1) · [nvbench](https://github.com/NVIDIA/nvbench/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (1)
+
+**GPU infrastructure**  
+[NVIDIA Container Toolkit](https://github.com/NVIDIA/nvidia-container-toolkit/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (5) · [k8s-device-plugin](https://github.com/NVIDIA/k8s-device-plugin/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (3) · [gpu-operator](https://github.com/NVIDIA/gpu-operator/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (1) · [go-nvlib](https://github.com/NVIDIA/go-nvlib/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (2) · [go-nvml](https://github.com/NVIDIA/go-nvml/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (1) · [Grove](https://github.com/ai-dynamo/grove/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (3) · [Snapshot](https://github.com/ai-dynamo/snapshot/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (1) · [topograph](https://github.com/dsx-ai-factory/topograph/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (1)
+
+**Training and data**  
+[NVFlare](https://github.com/NVIDIA/NVFlare/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (10) · [AIStore](https://github.com/NVIDIA/aistore/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (9) · [DALI](https://github.com/NVIDIA/DALI/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (5) · [TransformerEngine](https://github.com/NVIDIA/TransformerEngine/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (1) · [earth2studio](https://github.com/NVIDIA/earth2studio/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (2) · [multi-storage-client](https://github.com/NVIDIA/multi-storage-client/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (2) · [tilus](https://github.com/NVIDIA/tilus/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (2) · [warp](https://github.com/NVIDIA/warp/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (1)
+
+**NVIDIA NeMo**  
+[Automodel](https://github.com/NVIDIA-NeMo/Automodel/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (4) · [Switchyard](https://github.com/NVIDIA-NeMo/Switchyard/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (3) · [Emerging-Optimizers](https://github.com/NVIDIA-NeMo/Emerging-Optimizers/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (3) · [DataDesigner](https://github.com/NVIDIA-NeMo/DataDesigner/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (3) · [Gym](https://github.com/NVIDIA-NeMo/Gym/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (2) · [Curator](https://github.com/NVIDIA-NeMo/Curator/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (2) · [Run](https://github.com/NVIDIA-NeMo/Run/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (1)
+
+**LLM tooling and observability**  
+[MLflow](https://github.com/mlflow/mlflow/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (2) · [OpenLIT](https://github.com/openlit/openlit/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (6) · [openllmetry](https://github.com/traceloop/openllmetry/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (1) · [weaviate-python-client](https://github.com/weaviate/weaviate-python-client/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (1) · [haystack-core-integrations](https://github.com/deepset-ai/haystack-core-integrations/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (1) · [Anthropic Buffa](https://github.com/anthropics/buffa/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged) (4)
+
+[View all merged contributions on GitHub](https://github.com/search?q=author%3Av0ropaev+is%3Apr+is%3Amerged+is%3Apublic+-user%3Av0ropaev&type=pullrequests)
+
+</details>
+
 ### 👨‍💻 About me
 - 🤖 **AI Architect / Tech Lead** — designing LLM-powered systems and agent tooling (MCP).
 - 🏗️ **On-prem AI platform, end-to-end** — architecture & delivery lead of a closed-contour RAG platform (corporate-document Q&A + OCR + integrations) for a regulated enterprise: import-substitution stack, path to FSTEC-K2 / 152-FZ compliance.
 - 🚀 **High-load backend & infrastructure** — distributed systems, Kubernetes, observability & monitoring, CI/CD.
 - 🛡️ **Digital audit & AI security** — zero-trust APIs, LLM red-teaming, secure authentication.
-- 🎓 **BSc, Information Security — Computer Systems Security** @uniyar.
+- 🎓 **BSc in Information Security** (Computer Systems Security) · @uniyar.
 - 🐍 **Python-first.** Most of what I build runs on FastAPI + async Python.
 
 ### 🧰 Tech Stack
@@ -171,24 +213,7 @@
 - **[zta-internal-api-prototype](https://github.com/v0ropaev/zta-internal-api-prototype)** — Zero-Trust architecture for internal APIs: mutual TLS, JWT, RFC 8705 certificate-bound tokens; FastAPI reference with a central PDP, attack demos and benchmarks.
 - **[enhanced-jwt-safeguards](https://github.com/v0ropaev/enhanced-jwt-safeguards)** — Secure authentication on FastAPI: JWT with rate limiting, revocation and refresh.
 
-### 🌍 Open Source Contributions
-<p>
-  <a href="https://github.com/search?q=author%3Av0ropaev+is%3Apr+is%3Amerged+-user%3Av0ropaev&type=pullrequests">
-    <img src="https://img.shields.io/github/issues-search?query=author%3Av0ropaev%20is%3Apr%20is%3Amerged%20-user%3Av0ropaev&label=merged%20PRs&color=2EA44F" alt="Merged PRs"/>
-  </a>
-  <a href="https://github.com/search?q=author%3Av0ropaev+is%3Aissue+is%3Aclosed+reason%3Acompleted+-user%3Av0ropaev&type=issues">
-    <img src="https://img.shields.io/github/issues-search?query=author%3Av0ropaev%20is%3Aissue%20is%3Aclosed%20reason%3Acompleted%20-user%3Av0ropaev&label=bug%20reports%20fixed&color=0EA5E9" alt="Bug reports fixed"/>
-  </a>
-</p>
-
-Mostly upstream bug fixes across AI infrastructure, LLM tooling and security:
-- 🟩 **NVIDIA AI stack** — **[NeMo Agent Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (19) · **[NVFlare](https://github.com/NVIDIA/NVFlare/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (9) · **[AIStore](https://github.com/NVIDIA/aistore/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (9) · **[DALI](https://github.com/NVIDIA/DALI/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (5) · **[Container Toolkit](https://github.com/NVIDIA/nvidia-container-toolkit/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (5) · **[NeMo Automodel](https://github.com/NVIDIA-NeMo/Automodel/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (4) · **[NeMo Switchyard](https://github.com/NVIDIA-NeMo/Switchyard/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (3) · **[k8s-device-plugin](https://github.com/NVIDIA/k8s-device-plugin/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (3) · **[Emerging-Optimizers](https://github.com/NVIDIA-NeMo/Emerging-Optimizers/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (3) · **[DataDesigner](https://github.com/NVIDIA-NeMo/DataDesigner/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (2) · **[NeMo Curator](https://github.com/NVIDIA-NeMo/Curator/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (2) · **[NeMo Gym](https://github.com/NVIDIA-NeMo/Gym/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (2) · **[Earth2Studio](https://github.com/NVIDIA/earth2studio/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (2) · **[multi-storage-client](https://github.com/NVIDIA/multi-storage-client/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (2) · **[tilus](https://github.com/NVIDIA/tilus/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (2) · **[TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** · **[TransformerEngine](https://github.com/NVIDIA/TransformerEngine/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** · **[Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** · **[GPU Operator](https://github.com/NVIDIA/gpu-operator/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** · **[Warp](https://github.com/NVIDIA/warp/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** · **[nvbench](https://github.com/NVIDIA/nvbench/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** · **[NeMo-Run](https://github.com/NVIDIA-NeMo/Run/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)**
-- ⚡ **NVIDIA Dynamo (inference serving)** — **[aitune](https://github.com/ai-dynamo/aitune/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (5) · **[NIXL](https://github.com/ai-dynamo/nixl/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (3) · **[Grove](https://github.com/ai-dynamo/grove/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** · **[AIPerf](https://github.com/ai-dynamo/aiperf/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** · **[ModelExpress](https://github.com/ai-dynamo/modelexpress/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)**
-- 🤖 **LLM &amp; agent tooling** — **[OGX](https://github.com/ogx-ai/ogx/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (6) · **[Anthropic buffa](https://github.com/anthropics/buffa/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (4) · **[OpenLIT](https://github.com/openlit/openlit/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (3) · **[MLflow](https://github.com/mlflow/mlflow/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (2) · **[A2A Python SDK](https://github.com/a2aproject/a2a-python/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (2) · **[vLLM LLM Compressor](https://github.com/vllm-project/llm-compressor/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** · **[llguidance](https://github.com/guidance-ai/llguidance/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** · **[Haystack integrations](https://github.com/deepset-ai/haystack-core-integrations/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)**
-- 🛡️ **AI security &amp; privacy** — **[PyRIT](https://github.com/microsoft/PyRIT/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (6) · **[Presidio](https://github.com/data-privacy-stack/presidio/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** (2)
-- 🐍 **[CPython](https://github.com/python/cpython/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** — documentation fixes for `array` and `argparse`.
-- 🐞 **Bug reports fixed upstream** — **[Pydantic AI](https://github.com/pydantic/pydantic-ai/issues?q=is%3Aissue+author%3Av0ropaev+reason%3Acompleted)** · **[MCP Inspector](https://github.com/modelcontextprotocol/inspector/issues?q=is%3Aissue+author%3Av0ropaev)** · **[OpenInference](https://github.com/Arize-ai/openinference/issues?q=is%3Aissue+author%3Av0ropaev)** and others.
-
 ### 🛡️ AI Security &amp; Red-Teaming
-I work with and contribute to the open-source AI-security ecosystem:
+Tools I work with
+
 **[PyRIT](https://github.com/v0ropaev/PyRIT)** · **[garak](https://github.com/v0ropaev/garak)** · **[NeMo Guardrails](https://github.com/v0ropaev/Guardrails)** · **[LiteLLM](https://github.com/v0ropaev/litellm)** · **[Giskard](https://github.com/v0ropaev/giskard-oss)** · **[OpenLLMetry](https://github.com/v0ropaev/openllmetry)**

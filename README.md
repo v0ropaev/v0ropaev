@@ -5,7 +5,8 @@ I’m pursuing an MSc in Artificial Intelligence at ITMO University and hold a B
 ### Open source
 
 - **[CPython](https://github.com/python/cpython/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** · Standard library fixes, regression tests and documentation. My work on `gzip` and `tarfile` is credited in [What’s New in Python 3.16](https://github.com/python/cpython/blob/60d0167bd7c8bbe9ec6908ae8b33050544b201b7/Doc/whatsnew/3.16.rst#L1599-L1607).
-- **[NVIDIA](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Av0ropaev+org%3ANVIDIA+org%3ANVIDIA-NeMo+org%3Aai-dynamo&type=pullrequests)** · TensorRT-LLM, NeMo Agent Toolkit, Dynamo, NVFlare and GPU infrastructure.
+- **[NVIDIA TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** · YaRN scaling, RoPE parameter handling and multimodal benchmarking.
+- **[NVIDIA](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Av0ropaev+org%3ANVIDIA+org%3ANVIDIA-NeMo+org%3Aai-dynamo&type=pullrequests)** · Dynamo, NeMo Agent Toolkit, NVFlare and GPU infrastructure.
 - **[Anthropic](https://github.com/anthropics/buffa/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** · Buffa, a Protocol Buffers implementation in Rust.
 - **[Microsoft](https://github.com/microsoft/PyRIT/pulls?q=is%3Apr+author%3Av0ropaev+is%3Amerged)** · PyRIT, a framework for AI red teaming.
 - **[Agent2Agent](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Av0ropaev+org%3Aa2aproject&type=pullrequests)** · Python and Java SDKs.
